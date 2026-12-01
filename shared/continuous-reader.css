@@ -1,0 +1,47 @@
+.lightbox-wrap.screen-overlay.open{padding:12px;align-items:center}
+.modal.lightbox{width:min(1240px,100%);height:calc(100vh - 24px);height:calc(100dvh - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:hidden;display:flex;flex-direction:column;background:#edf0eb}
+.lightbox .modal-head,.lightbox .reader-toolbar,.lightbox .reader-caption,.lightbox .lightbox-footer{flex:0 0 auto}
+.lightbox .modal-head{padding:12px 16px;gap:12px;flex-wrap:nowrap}
+.lightbox .modal-head h2{font-size:16px;line-height:1.5;flex:1 1 auto;min-width:0;margin:0}
+.lightbox .modal-head>.icon-button{flex-shrink:0;min-width:44px;min-height:44px}
+.lightbox .zoom-controls{flex-shrink:0}
+.lightbox .reader-toolbar{padding:10px 16px;gap:8px}
+.lightbox .reader-toolbar select{min-height:40px;font-size:14px}
+.lightbox .reader-tabs{margin-left:auto}
+.lightbox .reader-tabs button{min-height:40px;font-size:14px}
+.continuous-reader{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;background:#edf0eb;scroll-behavior:auto;scrollbar-gutter:stable}
+.continuous-reader:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
+.reader-pages{width:100%;min-width:100%;padding:16px;box-sizing:border-box}
+.reader-page{margin:0 0 20px;background:#fff;border:1px solid #d6ddd2;border-radius:4px;overflow:hidden}
+.reader-page:last-child{margin-bottom:0}
+.reader-page-heading{margin:0;padding:10px 14px;font-size:14px;font-weight:600;line-height:1.6;color:#3c4b37;background:#fafbf8;border-bottom:1px solid #e2e7dd;word-break:keep-all;overflow-wrap:anywhere}
+.reader-page img{display:block;width:100%;max-width:none;height:auto;object-fit:contain;background:#fff}
+.reader-page img:not([src]){visibility:hidden}
+.reader-page-text{margin:0;padding:24px;white-space:pre-wrap;word-break:normal;overflow-wrap:anywhere;font:15px/1.85 ui-monospace,SFMono-Regular,Consolas,monospace;color:#2e3829}
+.reader-page-error{margin:0;padding:20px;font-size:15px;color:#9a3c32}
+.lightbox .reader-caption{font-size:13px;line-height:1.5;padding:8px 16px;color:#54634a}
+.lightbox .lightbox-footer{padding:10px 16px;gap:12px;font-size:14px;flex-wrap:wrap;justify-content:space-between}
+.lightbox-footer>div{display:flex;gap:8px}
+.lightbox-footer .button{min-height:40px;font-size:14px}
+#image-count{font-variant-numeric:tabular-nums;color:#45543d}
+@media(max-width:640px){
+  .lightbox-wrap.screen-overlay.open{padding:4px}
+  .modal.lightbox{height:calc(100vh - 8px);height:calc(100dvh - 8px);max-height:calc(100vh - 8px);max-height:calc(100dvh - 8px);border-radius:6px}
+  .lightbox .modal-head{padding:8px;flex-wrap:wrap;gap:4px 8px}
+  .lightbox .modal-head h2{font-size:14px;flex-basis:calc(100% - 56px);order:0}
+  .lightbox .modal-head>.icon-button{order:1}
+  .lightbox .zoom-controls{order:2;width:100%;justify-content:flex-end}
+  .lightbox .reader-toolbar{padding:8px;gap:6px}
+  .lightbox .reader-toolbar label{display:none}
+  .lightbox .reader-toolbar select{width:calc(50% - 3px);min-width:0;max-width:none;flex:1 1 0;font-size:13px}
+  .lightbox .reader-tabs{width:100%;margin-left:0}
+  .lightbox .reader-tabs button{flex:1;min-height:38px;font-size:14px}
+  .reader-pages{padding:8px}
+  .reader-page{margin-bottom:12px}
+  .reader-page-heading{font-size:13px;padding:8px}
+  .reader-page-text{font-size:14px;padding:16px}
+  .lightbox .reader-caption{font-size:12px;padding:6px 10px}
+  .lightbox .lightbox-footer{padding:8px;gap:8px;font-size:13px}
+  #image-count{order:-1;width:100%;text-align:center}
+  .lightbox-footer .button{min-height:40px;font-size:13px;padding:6px 9px}
+}

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f7f7f5">
-  <meta name="description" content="2026년 2학기 시험대비 학습 공간. Neuroscience와 Immunology 학습 노트를 한곳에서 확인하세요.">
+  <meta name="description" content="2026년 2학기 시험대비 학습 공간. Neuroscience, Immunology, BrainRecognition 학습 노트를 한곳에서 확인하세요.">
   <meta name="robots" content="noindex,nofollow">
   <title>2026-02 시험대비</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23537166'/%3E%3Cpath d='M16 18h13a5 5 0 0 1 5 5v25a7 7 0 0 0-7-5H16zm32 0H35a5 5 0 0 0-5 5v25a7 7 0 0 1 7-5h11z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -43,7 +43,7 @@
     .course-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
     .course-action{font-size:15px;font-weight:650;color:var(--accent);white-space:nowrap}
     .upcoming{margin-top:32px}
-    .upcoming .course-grid{gap:20px}
+    .upcoming .course-grid{gap:20px;grid-template-columns:1fr}
     .coming-soon{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 24px;border:1px dashed #cbd0c7;border-radius:var(--radius)}
     .coming-soon h3{margin:0;font-size:19px;line-height:1.4;font-weight:600;letter-spacing:-.01em}
     .coming-soon p{margin:4px 0 0;font-size:14px;color:var(--muted)}
@@ -51,6 +51,7 @@
     .site-footer{border-top:1px solid var(--line);padding-block:22px 28px;font-size:14px;color:var(--muted)}
     .site-footer p{margin:0}
     @media(min-width:760px){.course-description{max-width:30em}}
+    @media(min-width:1100px){#available-courses{grid-template-columns:repeat(3,minmax(0,1fr))}.course h3{font-size:26px}}
     @media(max-width:760px){.shell{width:calc(100% - 40px)}.header-inner{min-height:72px}main{padding-block:36px}.course-grid{gap:14px}.course{padding:22px 22px 0}.course h3{font-size:25px}.course-description{font-size:15px}.coming-soon{padding:18px}.coming-soon h3{font-size:18px}}
     @media(max-width:600px){.course-grid{grid-template-columns:1fr}.intro{margin-bottom:28px}.intro p{font-size:16px}.section-heading p{display:none}.course-meta{margin-bottom:18px}.course-description{font-size:16px;margin-bottom:22px}.upcoming{margin-top:28px}.upcoming .course-grid{gap:12px}.semester{font-size:13px}.brand{font-size:14px;gap:8px}.brand-mark{width:32px;height:32px}.course-footer{min-height:58px}.site-footer{font-size:13px}}
     @media(prefers-reduced-motion:reduce){.course{transition:none}}
@@ -83,7 +84,7 @@
     </header>
     <section aria-labelledby="available-heading">
       <div class="section-heading"><h2 id="available-heading">학습 과목</h2><p>각 과목의 학습 공간으로 이동합니다.</p></div>
-      <div class="course-grid">
+      <div class="course-grid" id="available-courses">
         <a class="course" href="Neuroscience_Interactive_Study.html" aria-labelledby="neuroscience-title neuroscience-action">
           <div class="course-meta">
             <svg class="course-icon" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9c-2-5-9-4-10 1-5 0-7 7-3 10-4 5 0 11 5 10 1 5 8 5 8 0zm0 0c2-5 9-4 10 1 5 0 7 7 3 10 4 5 0 11-5 10-1 5-8 5-8 0z"/><path d="M10 10c0 4 2 6 5 6m-8 4c3-1 6 0 7 3m-2 7c0-3 1-5 4-5m14-15c0 4-2 6-5 6m8 4c-3-1-6 0-7 3m2 7c0-3-1-5-4-5"/></svg>
@@ -102,13 +103,20 @@
           <p class="course-description">항체에서 암 면역까지, 면역 반응의 원리와 실험 읽기.</p>
           <div class="course-footer"><span>수업자료 8개</span><span class="course-action" id="immunology-action">학습 노트 열기</span></div>
         </a>
+        <a class="course" href="BrainRecognition.html" aria-labelledby="cognitive-title cognitive-action">
+          <div class="course-meta">
+            <svg class="course-icon" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M25 33v-6h6V17a12 12 0 1 0-24 0v4l-3 5h5v7"/><circle cx="19" cy="16" r="6"/><path d="M19 7v3m0 12v3m-9-9h3m12 0h3m-15-6 2 2m8 8 2 2m0-12-2 2m-8 8-2 2"/></svg>
+            <span class="status">학습 가능</span>
+          </div>
+          <h3 id="cognitive-title">BrainRecognition</h3><p class="korean">인지신경과학</p>
+          <p class="course-description">뇌영상에서 주의·행동·언어, 집행기능과 사회적 뇌까지.</p>
+          <div class="course-footer"><span>수업자료 7개</span><span class="course-action" id="cognitive-action">학습 노트 열기</span></div>
+        </a>
       </div>
     </section>
     <section class="upcoming" aria-labelledby="upcoming-heading">
       <div class="section-heading"><h2 id="upcoming-heading">추가 예정 과목</h2><p>자료가 준비되면 이곳에서 연결됩니다.</p></div>
       <div class="course-grid">
-        <!-- Connect BrainRecognition.html here when the study file is provided. -->
-        <article class="coming-soon" data-subject="BrainRecognition"><div><h3>BrainRecognition</h3><p>학습 자료가 추가될 예정입니다.</p></div><span class="status">준비 중</span></article>
         <!-- Connect Genetics.html here when the study file is provided. -->
         <article class="coming-soon" data-subject="Genetics"><div><h3>Genetics</h3><p>학습 자료가 추가될 예정입니다.</p></div><span class="status">준비 중</span></article>
       </div>
