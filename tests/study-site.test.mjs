@@ -11,7 +11,7 @@ const subjects = [
     course: '1412028c7e9bc296410cf447c7dfb18569ae4124397b48ecaa29fd20868a9c2a',
     images: '676adfc7ff891552def16a1406219a54fe277b477e563c335a6c8b3f9e0b87d9'},
   {file: 'Immunology_Interactive_Study.html', slides: 277, books: 444,
-    course: '7be351dcbb9eef270c169923a5b0e4ecd4e69c0b1d18516d87037f1bb0580322',
+    course: '2e17de3e2fed83b4c9710d2decbecdf712274e01838c5d4c68d7c96fbd3f6b13',
     images: '0beb635104ac3c60b2d99a02bb33046671050dc85ac81c6cbb8ded7d27e3205c'},
   {file: 'BrainRecognition.html', slides: 166, books: 202,
     course: '791a20770e55d02a6334f6953b90aebd96ca1ce438217bd5524922424db1f4f8',
