@@ -18,15 +18,28 @@ const subjects = [
     images: 'ecd6a195fd83acc49ccafd344788068f98af437783605986c8f79b5a8d2d7cbf'}
 ];
 
-test('hub links three live subjects and leaves Genetics as a placeholder', () => {
+test('hub links all four study subjects', () => {
   const html = read('index.html');
-  assert.equal((html.match(/<a class="course"/g) || []).length, 3);
-  assert.equal((html.match(/<article class="coming-soon"/g) || []).length, 1);
-  assert.match(html, /data-subject="Genetics"/);
-  for (const {file} of subjects) {
+  assert.equal((html.match(/<a class="course"/g) || []).length, 4);
+  assert.doesNotMatch(html, /추가 예정 과목/);
+  for (const file of [...subjects.map(s => s.file), 'Genetics.html']) {
     assert.ok(html.includes('href="' + file + '"'));
     assert.ok(existsSync(new URL('../' + file, import.meta.url)));
   }
+});
+
+test('Genetics preserves the standalone guide without private source links', () => {
+  const html = read('Genetics.html');
+  assert.match(html, /<title>Genetics · 6시간 학습자료<\/title>/);
+  assert.match(html, /href="\.\/"[^>]*>← 과목 목록/);
+  assert.doesNotMatch(html, /chatgpt\.com\/library|\baccount_id=|\blibfile_/i);
+  assert.equal((html.match(/<img\b[^>]*src="data:image\//g) || []).length, 3);
+  const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
+  for (const [, id] of html.matchAll(/\bhref="#([^"\s]+)"/g)) assert.ok(ids.has(id), `Missing anchor: ${id}`);
+  for (const id of ['search', 'grade-terms', 'timer-start', 'lac-output', 'source-ledger']) assert.ok(ids.has(id));
+  const scripts = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)];
+  assert.equal(scripts.length, 1);
+  new Script(scripts[0][1], {filename: 'Genetics.html'});
 });
 
 for (const subject of subjects) {

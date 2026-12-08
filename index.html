@@ -42,18 +42,12 @@
     .course-description{margin:0 0 24px;font-size:16px;line-height:1.75;flex:1}
     .course-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
     .course-action{font-size:15px;font-weight:650;color:var(--accent);white-space:nowrap}
-    .upcoming{margin-top:32px}
-    .upcoming .course-grid{gap:20px;grid-template-columns:1fr}
-    .coming-soon{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 24px;border:1px dashed #cbd0c7;border-radius:var(--radius)}
-    .coming-soon h3{margin:0;font-size:19px;line-height:1.4;font-weight:600;letter-spacing:-.01em}
-    .coming-soon p{margin:4px 0 0;font-size:14px;color:var(--muted)}
-    .coming-soon .status{color:var(--muted);background:#eceee8;white-space:nowrap}
     .site-footer{border-top:1px solid var(--line);padding-block:22px 28px;font-size:14px;color:var(--muted)}
     .site-footer p{margin:0}
     @media(min-width:760px){.course-description{max-width:30em}}
-    @media(min-width:1100px){#available-courses{grid-template-columns:repeat(3,minmax(0,1fr))}.course h3{font-size:26px}}
-    @media(max-width:760px){.shell{width:calc(100% - 40px)}.header-inner{min-height:72px}main{padding-block:36px}.course-grid{gap:14px}.course{padding:22px 22px 0}.course h3{font-size:25px}.course-description{font-size:15px}.coming-soon{padding:18px}.coming-soon h3{font-size:18px}}
-    @media(max-width:600px){.course-grid{grid-template-columns:1fr}.intro{margin-bottom:28px}.intro p{font-size:16px}.section-heading p{display:none}.course-meta{margin-bottom:18px}.course-description{font-size:16px;margin-bottom:22px}.upcoming{margin-top:28px}.upcoming .course-grid{gap:12px}.semester{font-size:13px}.brand{font-size:14px;gap:8px}.brand-mark{width:32px;height:32px}.course-footer{min-height:58px}.site-footer{font-size:13px}}
+    @media(min-width:1100px){.course h3{font-size:26px}}
+    @media(max-width:760px){.shell{width:calc(100% - 40px)}.header-inner{min-height:72px}main{padding-block:36px}.course-grid{gap:14px}.course{padding:22px 22px 0}.course h3{font-size:25px}.course-description{font-size:15px}}
+    @media(max-width:600px){.course-grid{grid-template-columns:1fr}.intro{margin-bottom:28px}.intro p{font-size:16px}.section-heading p{display:none}.course-meta{margin-bottom:18px}.course-description{font-size:16px;margin-bottom:22px}.semester{font-size:13px}.brand{font-size:14px;gap:8px}.brand-mark{width:32px;height:32px}.course-footer{min-height:58px}.site-footer{font-size:13px}}
     @media(prefers-reduced-motion:reduce){.course{transition:none}}
   </style>
   <script>
@@ -112,13 +106,15 @@
           <p class="course-description">뇌영상에서 주의·행동·언어, 집행기능과 사회적 뇌까지.</p>
           <div class="course-footer"><span>수업자료 7개</span><span class="course-action" id="cognitive-action">학습 노트 열기</span></div>
         </a>
-      </div>
-    </section>
-    <section class="upcoming" aria-labelledby="upcoming-heading">
-      <div class="section-heading"><h2 id="upcoming-heading">추가 예정 과목</h2><p>자료가 준비되면 이곳에서 연결됩니다.</p></div>
-      <div class="course-grid">
-        <!-- Connect Genetics.html here when the study file is provided. -->
-        <article class="coming-soon" data-subject="Genetics"><div><h3>Genetics</h3><p>학습 자료가 추가될 예정입니다.</p></div><span class="status">준비 중</span></article>
+        <a class="course" href="Genetics.html" aria-labelledby="genetics-title genetics-action">
+          <div class="course-meta">
+            <svg class="course-icon" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5c0 16 18 14 18 30M29 5c0 16-18 14-18 30M13 12h14m-14 16h14M17 7h6m-6 26h6"/></svg>
+            <span class="status">학습 가능</span>
+          </div>
+          <h3 id="genetics-title">Genetics</h3><p class="korean">유전학</p>
+          <p class="course-description">유전자 조절과 CRISPR부터 양적·집단유전학까지.</p>
+          <div class="course-footer"><span>6시간 학습 가이드</span><span class="course-action" id="genetics-action">학습 노트 열기</span></div>
+        </a>
       </div>
     </section>
   </main>
